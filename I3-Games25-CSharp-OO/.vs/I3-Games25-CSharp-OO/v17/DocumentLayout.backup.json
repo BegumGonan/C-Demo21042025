@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\b.gonan\\OneDrive - Interface3\\UNITY5\\C#\\I3-Games25-CSharp-OO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF512631-FF85-4554-B267-9192FE5F0F68}|Demo-Exceptions-Delegues\\Demo-Exceptions-Delegues.csproj|c:\\users\\b.gonan\\onedrive - interface3\\unity5\\c#\\i3-games25-csharp-oo\\demo-exceptions-delegues\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF512631-FF85-4554-B267-9192FE5F0F68}|Demo-Exceptions-Delegues\\Demo-Exceptions-Delegues.csproj|solutionrelative:demo-exceptions-delegues\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF512631-FF85-4554-B267-9192FE5F0F68}|Demo-Exceptions-Delegues\\Demo-Exceptions-Delegues.csproj|c:\\users\\b.gonan\\onedrive - interface3\\unity5\\c#\\i3-games25-csharp-oo\\demo-exceptions-delegues\\models\\poule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF512631-FF85-4554-B267-9192FE5F0F68}|Demo-Exceptions-Delegues\\Demo-Exceptions-Delegues.csproj|solutionrelative:demo-exceptions-delegues\\models\\poule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF512631-FF85-4554-B267-9192FE5F0F68}|Demo-Exceptions-Delegues\\Demo-Exceptions-Delegues.csproj|c:\\users\\b.gonan\\onedrive - interface3\\unity5\\c#\\i3-games25-csharp-oo\\demo-exceptions-delegues\\structures\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF512631-FF85-4554-B267-9192FE5F0F68}|Demo-Exceptions-Delegues\\Demo-Exceptions-Delegues.csproj|solutionrelative:demo-exceptions-delegues\\structures\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF512631-FF85-4554-B267-9192FE5F0F68}|Demo-Exceptions-Delegues\\Demo-Exceptions-Delegues.csproj|c:\\users\\b.gonan\\onedrive - interface3\\unity5\\c#\\i3-games25-csharp-oo\\demo-exceptions-delegues\\enums\\enumerations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF512631-FF85-4554-B267-9192FE5F0F68}|Demo-Exceptions-Delegues\\Demo-Exceptions-Delegues.csproj|solutionrelative:demo-exceptions-delegues\\enums\\enumerations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF512631-FF85-4554-B267-9192FE5F0F68}|Demo-Exceptions-Delegues\\Demo-Exceptions-Delegues.csproj|c:\\users\\b.gonan\\onedrive - interface3\\unity5\\c#\\i3-games25-csharp-oo\\demo-exceptions-delegues\\interfaces\\ipoule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF512631-FF85-4554-B267-9192FE5F0F68}|Demo-Exceptions-Delegues\\Demo-Exceptions-Delegues.csproj|solutionrelative:demo-exceptions-delegues\\interfaces\\ipoule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Position.cs",
+              "DocumentMoniker": "C:\\Users\\b.gonan\\OneDrive - Interface3\\UNITY5\\C#\\I3-Games25-CSharp-OO\\Demo-Exceptions-Delegues\\Structures\\Position.cs",
+              "RelativeDocumentMoniker": "Demo-Exceptions-Delegues\\Structures\\Position.cs",
+              "ToolTip": "C:\\Users\\b.gonan\\OneDrive - Interface3\\UNITY5\\C#\\I3-Games25-CSharp-OO\\Demo-Exceptions-Delegues\\Structures\\Position.cs",
+              "RelativeToolTip": "Demo-Exceptions-Delegues\\Structures\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T12:10:46.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Poule.cs",
+              "DocumentMoniker": "C:\\Users\\b.gonan\\OneDrive - Interface3\\UNITY5\\C#\\I3-Games25-CSharp-OO\\Demo-Exceptions-Delegues\\Models\\Poule.cs",
+              "RelativeDocumentMoniker": "Demo-Exceptions-Delegues\\Models\\Poule.cs",
+              "ToolTip": "C:\\Users\\b.gonan\\OneDrive - Interface3\\UNITY5\\C#\\I3-Games25-CSharp-OO\\Demo-Exceptions-Delegues\\Models\\Poule.cs",
+              "RelativeToolTip": "Demo-Exceptions-Delegues\\Models\\Poule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T11:46:47.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Enumerations.cs",
+              "DocumentMoniker": "C:\\Users\\b.gonan\\OneDrive - Interface3\\UNITY5\\C#\\I3-Games25-CSharp-OO\\Demo-Exceptions-Delegues\\Enums\\Enumerations.cs",
+              "RelativeDocumentMoniker": "Demo-Exceptions-Delegues\\Enums\\Enumerations.cs",
+              "ToolTip": "C:\\Users\\b.gonan\\OneDrive - Interface3\\UNITY5\\C#\\I3-Games25-CSharp-OO\\Demo-Exceptions-Delegues\\Enums\\Enumerations.cs",
+              "RelativeToolTip": "Demo-Exceptions-Delegues\\Enums\\Enumerations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T11:44:17.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPoule.cs",
+              "DocumentMoniker": "C:\\Users\\b.gonan\\OneDrive - Interface3\\UNITY5\\C#\\I3-Games25-CSharp-OO\\Demo-Exceptions-Delegues\\Interfaces\\IPoule.cs",
+              "RelativeDocumentMoniker": "Demo-Exceptions-Delegues\\Interfaces\\IPoule.cs",
+              "ToolTip": "C:\\Users\\b.gonan\\OneDrive - Interface3\\UNITY5\\C#\\I3-Games25-CSharp-OO\\Demo-Exceptions-Delegues\\Interfaces\\IPoule.cs",
+              "RelativeToolTip": "Demo-Exceptions-Delegues\\Interfaces\\IPoule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T11:40:04.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\b.gonan\\OneDrive - Interface3\\UNITY5\\C#\\I3-Games25-CSharp-OO\\Demo-Exceptions-Delegues\\Program.cs",
+              "RelativeDocumentMoniker": "Demo-Exceptions-Delegues\\Program.cs",
+              "ToolTip": "C:\\Users\\b.gonan\\OneDrive - Interface3\\UNITY5\\C#\\I3-Games25-CSharp-OO\\Demo-Exceptions-Delegues\\Program.cs",
+              "RelativeToolTip": "Demo-Exceptions-Delegues\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T11:35:03.589Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.AssemblyInfoInputs.cache
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.AssemblyInfo.cs
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.csproj.CoreCompileInputs.cache
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.exe
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.deps.json
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.runtimeconfig.json
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.dll
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.pdb
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.dll
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\obj\Debug\net8.0\refint\I3Unity.dll
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.pdb
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.genruntimeconfig.cache
+C:\Users\b.gonan\source\repos\I3Unity\I3Unity\obj\Debug\net8.0\ref\I3Unity.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.exe
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.deps.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.runtimeconfig.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.AssemblyInfoInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.AssemblyInfo.cs
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.csproj.CoreCompileInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\obj\Debug\net8.0\refint\I3Unity.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.genruntimeconfig.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C++++\I3Unity\I3Unity\obj\Debug\net8.0\ref\I3Unity.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.exe
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.deps.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.runtimeconfig.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\bin\Debug\net8.0\I3Unity.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.AssemblyInfoInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.AssemblyInfo.cs
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.csproj.CoreCompileInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\obj\Debug\net8.0\refint\I3Unity.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\obj\Debug\net8.0\I3Unity.genruntimeconfig.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3Unity\I3Unity\obj\Debug\net8.0\ref\I3Unity.dll

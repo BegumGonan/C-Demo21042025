@@ -1,0 +1,14 @@
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\bin\Debug\net8.0\Demo-Static.exe
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\bin\Debug\net8.0\Demo-Static.deps.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\bin\Debug\net8.0\Demo-Static.runtimeconfig.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\bin\Debug\net8.0\Demo-Static.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\bin\Debug\net8.0\Demo-Static.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\obj\Debug\net8.0\Demo-Static.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\obj\Debug\net8.0\Demo-Static.AssemblyInfoInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\obj\Debug\net8.0\Demo-Static.AssemblyInfo.cs
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\obj\Debug\net8.0\Demo-Static.csproj.CoreCompileInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\obj\Debug\net8.0\Demo-Static.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\obj\Debug\net8.0\refint\Demo-Static.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\obj\Debug\net8.0\Demo-Static.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\obj\Debug\net8.0\Demo-Static.genruntimeconfig.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Static\obj\Debug\net8.0\ref\Demo-Static.dll

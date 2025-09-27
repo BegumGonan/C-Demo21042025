@@ -1,0 +1,14 @@
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\bin\Debug\net8.0\Exo-Monopoly.exe
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\bin\Debug\net8.0\Exo-Monopoly.deps.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\bin\Debug\net8.0\Exo-Monopoly.runtimeconfig.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\bin\Debug\net8.0\Exo-Monopoly.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\bin\Debug\net8.0\Exo-Monopoly.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\obj\Debug\net8.0\Exo-Monopoly.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\obj\Debug\net8.0\Exo-Monopoly.AssemblyInfoInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\obj\Debug\net8.0\Exo-Monopoly.AssemblyInfo.cs
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\obj\Debug\net8.0\Exo-Monopoly.csproj.CoreCompileInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\obj\Debug\net8.0\Exo-Monopoly.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\obj\Debug\net8.0\refint\Exo-Monopoly.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\obj\Debug\net8.0\Exo-Monopoly.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\obj\Debug\net8.0\Exo-Monopoly.genruntimeconfig.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Exo-Monopoly\obj\Debug\net8.0\ref\Exo-Monopoly.dll

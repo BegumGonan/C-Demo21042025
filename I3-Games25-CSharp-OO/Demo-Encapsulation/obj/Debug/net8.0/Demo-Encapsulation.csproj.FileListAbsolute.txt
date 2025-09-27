@@ -1,0 +1,14 @@
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\bin\Debug\net8.0\Demo-Encapsulation.exe
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\bin\Debug\net8.0\Demo-Encapsulation.deps.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\bin\Debug\net8.0\Demo-Encapsulation.runtimeconfig.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\bin\Debug\net8.0\Demo-Encapsulation.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\bin\Debug\net8.0\Demo-Encapsulation.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\obj\Debug\net8.0\Demo-Encapsulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\obj\Debug\net8.0\Demo-Encapsulation.AssemblyInfoInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\obj\Debug\net8.0\Demo-Encapsulation.AssemblyInfo.cs
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\obj\Debug\net8.0\Demo-Encapsulation.csproj.CoreCompileInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\obj\Debug\net8.0\Demo-Encapsulation.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\obj\Debug\net8.0\refint\Demo-Encapsulation.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\obj\Debug\net8.0\Demo-Encapsulation.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\obj\Debug\net8.0\Demo-Encapsulation.genruntimeconfig.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Encapsulation\obj\Debug\net8.0\ref\Demo-Encapsulation.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Demo-NameSpace/1.0.0": {
+        "runtime": {
+          "Demo-NameSpace.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Demo-NameSpace/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

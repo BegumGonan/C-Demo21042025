@@ -1,0 +1,14 @@
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\obj\Debug\net8.0\Demo-Enummeration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\obj\Debug\net8.0\Demo-Enummeration.AssemblyInfoInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\obj\Debug\net8.0\Demo-Enummeration.AssemblyInfo.cs
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\obj\Debug\net8.0\Demo-Enummeration.csproj.CoreCompileInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\bin\Debug\net8.0\Demo-Enummeration.exe
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\bin\Debug\net8.0\Demo-Enummeration.deps.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\bin\Debug\net8.0\Demo-Enummeration.runtimeconfig.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\bin\Debug\net8.0\Demo-Enummeration.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\bin\Debug\net8.0\Demo-Enummeration.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\obj\Debug\net8.0\Demo-Enummeration.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\obj\Debug\net8.0\refint\Demo-Enummeration.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\obj\Debug\net8.0\Demo-Enummeration.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\obj\Debug\net8.0\Demo-Enummeration.genruntimeconfig.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Enummeration\obj\Debug\net8.0\ref\Demo-Enummeration.dll

@@ -1,0 +1,14 @@
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\bin\Debug\net8.0\Demo-NameSpace.exe
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\bin\Debug\net8.0\Demo-NameSpace.deps.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\bin\Debug\net8.0\Demo-NameSpace.runtimeconfig.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\bin\Debug\net8.0\Demo-NameSpace.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\bin\Debug\net8.0\Demo-NameSpace.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\obj\Debug\net8.0\Demo-NameSpace.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\obj\Debug\net8.0\Demo-NameSpace.AssemblyInfoInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\obj\Debug\net8.0\Demo-NameSpace.AssemblyInfo.cs
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\obj\Debug\net8.0\Demo-NameSpace.csproj.CoreCompileInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\obj\Debug\net8.0\Demo-NameSpace.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\obj\Debug\net8.0\refint\Demo-NameSpace.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\obj\Debug\net8.0\Demo-NameSpace.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\obj\Debug\net8.0\Demo-NameSpace.genruntimeconfig.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-NameSpace\obj\Debug\net8.0\ref\Demo-NameSpace.dll

@@ -1,0 +1,14 @@
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\bin\Debug\net8.0\Demo-Interface-Exceptions-Delegues.exe
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\bin\Debug\net8.0\Demo-Interface-Exceptions-Delegues.deps.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\bin\Debug\net8.0\Demo-Interface-Exceptions-Delegues.runtimeconfig.json
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\bin\Debug\net8.0\Demo-Interface-Exceptions-Delegues.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\bin\Debug\net8.0\Demo-Interface-Exceptions-Delegues.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\Demo-Interface-Exceptions-Delegues.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\Demo-Interface-Exceptions-Delegues.AssemblyInfoInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\Demo-Interface-Exceptions-Delegues.AssemblyInfo.cs
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\Demo-Interface-Exceptions-Delegues.csproj.CoreCompileInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\Demo-Interface-Exceptions-Delegues.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\refint\Demo-Interface-Exceptions-Delegues.dll
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\Demo-Interface-Exceptions-Delegues.pdb
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\Demo-Interface-Exceptions-Delegues.genruntimeconfig.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\ref\Demo-Interface-Exceptions-Delegues.dll

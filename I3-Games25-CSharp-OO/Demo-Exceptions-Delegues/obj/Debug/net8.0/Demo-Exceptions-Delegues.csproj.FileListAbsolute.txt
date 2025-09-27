@@ -1,0 +1,4 @@
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\Demo-Exceptions-Delegues.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\Demo-Exceptions-Delegues.AssemblyInfoInputs.cache
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\Demo-Exceptions-Delegues.AssemblyInfo.cs
+C:\Users\b.gonan\OneDrive - Interface3\UNITY5\C#\I3-Games25-CSharp-OO\Demo-Exceptions-Delegues\obj\Debug\net8.0\Demo-Exceptions-Delegues.csproj.CoreCompileInputs.cache
